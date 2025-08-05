@@ -1,0 +1,99 @@
+<html lang="es">
+<head style="background-color: rgb(113, 95, 160);">
+  <meta charset="UTF-8">
+  <title>Pokémones mafiosos</title>
+</head>
+<body style="background-color: rgb(113, 95, 160);">
+
+  <h1 style="background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg_4BHIzYSRqvHwN3dqLSKmGSoXD-jOWS9_g&s);
+    display: flex; 
+    text-align: center; 
+    font-size: 100px; 
+    color: aliceblue;">Pokémones mafiosos</h1>
+
+  <ul style="list-style: none; 
+    padding: 40px; 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px;
+    justify-content: center;
+    ">
+  
+    <li style="border: 2px solid #000;background-color: antiquewhite; text-align: center; padding: 40px;">
+      <h3 style="margin: 10px 0;" >pokémon 88</h3>
+        <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/088.png" alt="Imagen 3" style="max-width: 100%; max-height: 100%"
+          onmouseenter="playSound('Grimer')"
+          onmouseleave="stopSound('Grimer')">
+      <h3 style="font-size: 50px;">Hola, yo soy Grimer</h3>
+      <audio id="Grimer" src="grimer.mp3"></audio>
+    </li>
+    
+    <li style="border: 2px solid #000; background-color: rgb(255, 196, 242); text-align: center; padding: 40px;">
+      <h3 style="margin: 10px 0;" >pokémon 132</h3>
+        <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/132.png" alt="Imagen 3" style="max-width: 100%; max-height: 100%"
+          onmouseenter="playSound('ditto')"
+          onmouseleave="stopSound('ditto')">
+      <h3 style="font-size: 50px;">Hola, yo soy Ditto</h3>
+        <audio id="ditto" src="ditto.mp3"></audio>
+    </li>
+    
+    <li style="border: 2px solid #000; background-color: antiquewhite; text-align: center; padding: 40px;">
+      <h3 style="margin: 10px 0;" >pokémon 151</h3>
+        <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/151.png" alt="Imagen 3" style="max-width: 100%; max-height: 100%"
+          onmouseenter="playSound('mewtwo')"
+          onmouseleave="stopSound('mewtwo')">
+      <h3 style="font-size: 50px;">
+          Hola, yo soy Mew</h3>
+        <audio id="mewtwo" src="mewtwo.mp3"></audio>
+    </li>
+    
+    <li style="border: 2px solid #000; background-color: rgb(255, 196, 242); text-align: center; padding: 40px;"
+    onmouseenter="playSound('lugia')"
+          onmouseleave="stopSound('lugia')">
+      <h3 style="margin: 10px 0;" >pokémon 294</h3>
+        <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/294.png" alt="Imagen 3" style="max-width: 100%; max-height: 100%"
+          >
+      <h3 style="font-size: 50px;">Hola, yo soy Lugia</h3>
+        <audio id="lugia" src="lugia.mp3"></audio>
+    </li>
+    
+    <li style="border: 2px solid #000;background-color: antiquewhite; text-align: center; padding: 40px;">
+      <h3 style="margin: 10px 0;" >pokémon 493</h3>
+        <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/493.png" alt="Imagen 3" style="max-width: 100%; max-height: 100%"
+          onmouseenter="document.getElementById('arceus').play();"
+          onmouseleave="let audio = document.getElementById('arceus'); audio.pause(); audio.currentTime = 0;">
+      <h3 style="font-size: 50px;">Hola, yo soy Arceus</h3>
+        <audio id="arceus" src="arceus.mp3"></audio>
+    </li>
+    
+    <li style="border: 2px solid #000; background-color:rgb(255, 196, 242); text-align: center; padding: 40px;">
+      <h3 style="margin: 10px 0;" >pokémon 718</h3>
+        <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/718.png" alt="Imagen 3" style="max-width: 100%; max-height: 100%"
+          onmouseenter="playSound('zygarde-10')"
+          onmouseleave="stopSound('zygarde-10')">
+      <h3 style="font-size: 50px;">
+          Hola, yo soy Zygarde</h3>
+        <audio id="zygarde-10" src="zygarde-10.mp3"></audio>
+      </li>
+  </ul>
+
+<script>
+    function playSound(id) {
+      const audio=document.getElementById(id)
+      audio.currentTime=0;
+      audio.play();
+    }
+
+    function stopSound(id) {
+      const audio=document.getElementById(id)
+      audio.pause();
+      audio.currentTime=0;
+    }
+</script>
+
+<footer style="font-size: 100px; text-align: center;background-color: antiquewhite;">¡Elige a tu Pokémon favorito!</footer>
+<address style="font-size: 80px; background-color: antiquewhite; text-align: center;height: 250px;;">Evelyn Barbosa.<br>
+  SENA - Producción de multimedia.
+</address>
+</body>
+</html>
